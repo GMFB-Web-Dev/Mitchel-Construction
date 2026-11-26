@@ -31,15 +31,17 @@ export function HomeHero() {
     <div className="hero-slides">{slides.map((src,index) => <Image key={src} src={src} alt="" fill priority={index===0} loading="eager" sizes="100vw" className={`hero-image ${index===active ? "active" : ""}`} />)}</div>
     <div className="hero-overlay" />
     <div className="hero-content container">
-      <h1 className="hero-swipe hero-swipe-left">COMMERCIAL CONSTRUCTION ACROSS WAIKATO &amp; BEYOND</h1>
-      <p className="hero-swipe hero-swipe-right">MITCHELL CONSTRUCTION DELIVERS TRUSTED COMMERCIAL BUILDING, PROJECT MANAGEMENT, EDUCATION, ACCESSIBILITY AND MODULAR CONSTRUCTION PROJECTS ACROSS WAIKATO, BAY OF PLENTY, AUCKLAND AND WIDER NEW ZEALAND. BACKED BY DECADES OF EXPERIENCE, WE BRING PRACTICAL PLANNING, PROVEN WORKMANSHIP AND A RELIABLE TEAM TO EVERY PROJECT.</p>
+      <h1 className="hero-swipe hero-swipe-left">Commercial Construction Across Waikato &amp; Beyond</h1>
+      <p className="hero-swipe hero-swipe-right">
+        Mitchell Construction delivers trusted commercial building, project management, education, accessibility and modular construction projects across Waikato, Bay of Plenty, Auckland and wider New Zealand. Backed by decades of experience, we bring practical planning, proven workmanship and a reliable team to every project.
+      </p>
       <div className="hero-actions"><Link className="button button-ghost" href="/services">SERVICES</Link><Link className="button button-ghost" href="/contact-us">CONTACT</Link></div>
     </div>
     <div className="home-facts">
       <div className="home-fact"><FactIcon type="calendar" /><span>ESTABLISHED<br />1987</span></div>
       <div className="home-fact"><FactIcon type="pin" /><span>WAIKATO<br />BASED</span></div>
       <div className="home-fact"><FactIcon type="quality" /><span>QUALITY<br />WORKMANSHIP</span></div>
-      <div className="home-fact"><FactIcon type="safety" /><span>SAFE SITE<br />MANAGMENT</span></div>
+      <div className="home-fact"><FactIcon type="safety" /><span>SAFE SITE<br />MANAGEMENT</span></div>
     </div>
   </section>;
 }

@@ -96,8 +96,8 @@ export const services: Service[] = [
   },
   {
     slug: "moh-acc-kainga-ora",
-    title: "MOH / ACC / Kāinga Ora",
-    heroTitle: "MOH/ACC/ Kainga Ora",
+    title: "MOH/ACC/ Kāinga Ora",
+    heroTitle: "MOH/ACC/ Kāinga Ora",
     intro: "Supporting safer, more independent living through carefully planned home accessibility modifications.",
     cardIntro: "Our carefully planned housing modifications help disabled people live more safely and independently, with work completed in coordination with health organisations.",
     hero: "/assets/figma/moh-imgPlaceholderImage.png",
@@ -274,5 +274,5 @@ export const contactItems = [
   ["PHONE", "07 847 1204"],
   ["OFFICE", "Unit 1/550 Te Rapa Road, Te Rapa, Hamilton"],
   ["HOURS", "Monday to Friday 7AM–5PM"],
-  ["LOCATIONS", "Waikato, Bay of Plenty, Auckland, Taupō, Hawke’s Bay / Napier, New Plymouth, Cental North & the Upper North"],
+  ["LOCATIONS", "Waikato, Bay of Plenty, Auckland, Taupō, Hawke’s Bay / Napier, New Plymouth, Central North & the Upper North"],
 ] as const;

@@ -25,10 +25,9 @@ function ProofIcon() {
 }
 
 function ServiceCard({ service, layout, direction }: { service: (typeof services)[number]; layout: "compact" | "tall"; direction: "left" | "right" }) {
-  const displayTitle = service.slug === "moh-acc-kainga-ora" ? "MOH/ACC/ Kāinga Ora" : service.title.toUpperCase();
   return <Reveal className={`home-service-card home-service-${layout} home-service-${service.slug}`} direction={direction}>
     <div className="home-service-copy">
-      <h3>{displayTitle}</h3>
+      <h3>{service.title}</h3>
       <p>{service.cardIntro}</p>
       <Link className="action-link" href={`/${service.slug}`}>LEARN MORE <ArrowIcon /></Link>
     </div>

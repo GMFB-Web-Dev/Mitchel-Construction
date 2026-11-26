@@ -11,7 +11,12 @@ const featured = [
   { id: "st-johns-college-block-c", title: "St John’s College - Block C ILE Upgrade", image: "/assets/figma/projects-imgPlaceholderImage1.png", text: "Major Block C refurbishment including staged interior upgrades, new toilet facilities, external walkways, services, and a steel and concrete balcony." },
   { id: "lic-block-a", title: "LIC Block A ST Genetics Laboratory – PC2 Laboratory", image: "/assets/figma/projects-imgPlaceholderImage2.png", text: "PC2 laboratory refurbishment within a live 24/7 LIC facility, completed with careful staging, safety controls, and clear communication." },
   { id: "omakere-school", title: "Omakere School", image: "/assets/figma/projects-imgPlaceholderImage10.png", text: "Staged redevelopment including temporary classrooms, demolition, site recontouring, retaining walls, modular classrooms, covered accessways, outdoor learning areas, and sports court." },
-  { id: "waikato-diocesan-school", title: "Waikato Diocesan School for Girls – Sports Education Centre", image: "/assets/figma/projects-imgPlaceholderImage9.png", text: "Award-winning 1,200m² sports education centre with fitness rooms, classrooms, offices, retail space and sustainable building features." },
+  {
+    id: "waikato-diocesan-school",
+    title: "Waikato Diocesan School for Girls – Sports Education Centre",
+    image: "/assets/figma/projects-imgPlaceholderImage9.png",
+    text: "Award-winning 1,200m² sports education centre with fitness rooms, classrooms, offices, retail spaces, sustainable features, decking, landscaping, and planting.",
+  },
 ];
 
 const normalize = (value: number) => (value + featured.length) % featured.length;

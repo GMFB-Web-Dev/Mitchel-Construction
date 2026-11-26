@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Mitchell Construction | Waikato Commercial Builders",
   description:
-    "Mitchell Construction delivers commercial, education, project management, accessibility and modular building projects across Waikato and New Zealand.",
+    "Waikato commercial construction experts delivering education, modular, MOH/ACC and specialist building projects safely, on time and within budget since 1987.",
   metadataBase: new URL("https://mitchellconstruction.co.nz"),
 };
 

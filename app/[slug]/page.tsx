@@ -78,10 +78,51 @@ function WhyUs({ title }: { title: string }) {
 }
 
 function ServicesPage() {
-  return <SiteShell><main className="services-page"><Hero title="Complete Construction Services Across Waikato" description="Delivering reliable education, commercial, and specialist construction services across Hamilton and the wider Waikato." image="/assets/figma/services-imgHeader02.png" primary="PROJECTS" primaryHref="/projects" certifications outlinedActions showActionArrows={false} />
-    <section className="section services-deliver"><div className="container"><p className="eyebrow">OUR SERVICES</p><h2>WHAT WE DELIVER</h2><div className="service-showcase">{services.map((service,index) => <Reveal className={`service-showcase-card service-showcase-${service.slug}`} key={service.slug} direction={index%2 ? "right" : "left"} delay={(index%2)*80}><div className="service-showcase-copy"><h3>{service.title.toUpperCase()}</h3><p>{service.cardIntro}</p><Link className="action-link" href={`/${service.slug}`}>LEARN MORE <ArrowIcon /></Link></div><div className="service-showcase-image"><Image src={serviceShowcaseImages[service.slug]} alt={`${service.title} project`} fill sizes="(max-width:820px) 90vw, 50vw" /></div></Reveal>)}</div></div></section>
-    <FeaturedProjectsCarousel variant="services" /><ContactBand showMap={false} />
-  </main></SiteShell>;
+  return (
+    <SiteShell>
+      <main className="services-page">
+        <Hero
+          title="Complete Construction Services Across Waikato"
+          description="Delivering reliable education, commercial, and specialist construction services across Hamilton and the wider Waikato."
+          image="/assets/figma/services-imgHeader02.png"
+          primary="PROJECTS"
+          primaryHref="/projects"
+          certifications
+          outlinedActions
+          showActionArrows={false}
+        />
+        <section className="section services-deliver">
+          <div className="container">
+            <p className="eyebrow">OUR SERVICES</p>
+            <h2>WHAT WE DELIVER</h2>
+            <div className="service-showcase">
+              {services.map((service, index) => (
+                <Reveal
+                  className={`service-showcase-card service-showcase-${service.slug}`}
+                  key={service.slug}
+                  direction={index % 2 ? "right" : "left"}
+                  delay={(index % 2) * 80}
+                >
+                  <div className="service-showcase-copy">
+                    <h3>{service.title}</h3>
+                    <p>{service.cardIntro}</p>
+                    <Link className="action-link" href={`/${service.slug}`}>
+                      LEARN MORE <ArrowIcon />
+                    </Link>
+                  </div>
+                  <div className="service-showcase-image">
+                    <Image src={serviceShowcaseImages[service.slug]} alt={`${service.title} project`} fill sizes="(max-width:820px) 90vw, 50vw" />
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+        <FeaturedProjectsCarousel variant="services" />
+        <ContactBand showMap={false} />
+      </main>
+    </SiteShell>
+  );
 }
 
 const team = [
