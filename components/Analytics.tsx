@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { analyticsAllowed, type AnalyticsPreference } from "@/lib/analytics-policy";
 const preferenceKey = "mitchell.analytics.v1";
 const googleTag = "GT-MJKDSHJX";
+const clarityProject = "10128lohtcl";
 
 function browserPrivacySignal() {
   const n = navigator as Navigator & { globalPrivacyControl?: boolean };
@@ -30,7 +31,7 @@ function stopTracking() {
   w.clarity?.("consentv2", {ad_Storage:"denied",analytics_Storage:"denied"});
 }
 
-// IDs are verified on the legacy branded home and contact pages.
+// Google tag verified on legacy branded pages; Clarity project verified in the GMFB account for the exact branded domain.
 // Loading is gated on the site's hostname, production and privacy preference.
 export function Analytics({ production, hostname }: { production: boolean; hostname: string }) {
   const [state, setState] = useState({ branded: false, checked: false, eligibleNZ: false, privacySignal: false, canRemember: false, preference: null as AnalyticsPreference });
@@ -129,6 +130,9 @@ export function Analytics({ production, hostname }: { production: boolean; hostn
           {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('set','ads_data_redaction',true);gtag('js',new Date());const page=location.origin+location.pathname;const ref=document.referrer?new URL(document.referrer).origin:'';gtag('set',{page_location:page,page_referrer:ref,allow_google_signals:false,allow_ad_personalization_signals:false});gtag('config','${googleTag}',{page_location:page,page_referrer:ref});`}
         </Script>
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${googleTag}`} strategy="afterInteractive" />
+        <Script id="mitchell-clarity-init" strategy="afterInteractive">
+          {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};c[a](\'consentv2\',{ad_Storage:\'denied\',analytics_Storage:\'granted\'});t=l.createElement(r);t.async=1;t.src=\'https://www.clarity.ms/tag/\'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,\'clarity\',\'script\',\'${clarityProject}\');`}
+        </Script>
       </>}
     </>
   );
