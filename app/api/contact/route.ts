@@ -3,7 +3,6 @@ import { ContactEnquiryEmail } from "@/emails/contact-enquiry";
 import { isTurnstileTestKey, verifyTurnstile } from "@/lib/turnstile";
 import { exactRecipient, contactFailureRecord, type ContactStage, type ContactErrorClass } from "@/lib/contact-diagnostics";
 
-export const runtime = "nodejs";
 const HOST = "mitchellconstruction.co.nz";
 const recipientAllowlist = ["office@mitchellconstruction.co.nz"];
 const knownFormIds = ["mitchell-contact"];
