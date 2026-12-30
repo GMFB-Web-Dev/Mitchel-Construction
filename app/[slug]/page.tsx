@@ -12,6 +12,7 @@ import { Reveal } from "@/components/Reveal";
 import { ArrowIcon } from "@/components/InteractionIcons";
 import { ContactBand, Hero, SiteShell } from "@/components/SiteShell";
 import { contactItems, projects, services } from "@/lib/site-data";
+import { canonical } from "@/lib/site-policy";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -40,7 +41,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const service = services.find((item) => item.slug === slug);
   const title = service?.title ?? ({ "about-us": "About Us", services: "Services", projects: "Projects", "contact-us": "Contact Us" } as Record<string,string>)[slug];
-  return title ? { title: `${title} | Mitchell Construction` } : {};
+  return title ? { title: `${title} | Mitchell Construction`, alternates:{canonical:canonical("/"+slug)} } : {robots:{index:false,follow:false}};
 }
 
 export default async function DynamicPage({ params }: PageProps) {

@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { canonical } from "@/lib/site-policy";
 import Image from "next/image";
 import Link from "next/link";
 import { CertificationStrip, ContactBand, SiteShell } from "@/components/SiteShell";
@@ -6,6 +8,8 @@ import { FeaturedProjectsCarousel } from "@/components/FeaturedProjectsCarousel"
 import { Reveal } from "@/components/Reveal";
 import { ArrowIcon } from "@/components/InteractionIcons";
 import { services } from "@/lib/site-data";
+
+export const metadata: Metadata={alternates:{canonical:canonical("/")}};
 
 const [projectManagement, commercial, moh, education, modular] = services;
 

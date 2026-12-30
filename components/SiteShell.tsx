@@ -80,7 +80,7 @@ export function SiteFooter() {
         <FooterNav />
       </div>
       <div className="container footer-bottom">
-        <p>© 2021 - 2026 Mitchell Construction Ltd. Unit 1/550 Te Rapa Road, Te Rapa, Hamilton +6478471204. Powered by <a href="https://gmfb.co.nz/">GMFB Ltd.</a> Page: Construction Company Hamilton | Licensed Building Practitioner<br />- Last updated: 30th April, 2026 <Link href="/">Site Map</Link> | <Link href="/">Links to other quality businesses.</Link></p>
+        <p>© 2021 - 2026 Mitchell Construction Ltd. Unit 1/550 Te Rapa Road, Te Rapa, Hamilton +6478471204. Powered by <a href="https://gmfb.co.nz/">GMFB Ltd.</a> Page: Construction Company Hamilton | Licensed Building Practitioner<br />- Last updated: 30th April, 2026 <Link href="/sitemap.xml">Site Map</Link> | <Link href="/privacy-policy">Privacy Policy</Link> | <Link href="/privacy-policy#analytics">Cookie Settings</Link> | <Link href="/">Links to other quality businesses.</Link></p>
         <div className="socials"><span>f</span><span>◎</span><span>in</span></div>
       </div>
     </footer>
