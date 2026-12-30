@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   trailingSlash: true,
-  async redirects() { return [{source:"/wp-sitemap.xml",destination:"/sitemap.xml",permanent:true},{source:"/sitemap_index.xml",destination:"/sitemap.xml",permanent:true}]; },
+  async redirects() { return ["/wp-sitemap.xml","/sitemap_index.xml","/post-sitemap1.xml","/page-sitemap1.xml","/category-sitemap1.xml"].map(source=>({source,destination:"/sitemap.xml",permanent:true})); },
   async headers() {
     const noindex={key:"X-Robots-Tag",value:"noindex, nofollow"};
     return [
